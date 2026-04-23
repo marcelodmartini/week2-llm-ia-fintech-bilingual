@@ -1,0 +1,11 @@
+{
+  "name": "week2-tool-runtime-fintech",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types src/main.ts",
+    "dev:server": "node --experimental-strip-types src/http/server.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  }
+}
